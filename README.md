@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi 👋 I'm Swati Bhiste
 
-<!--
-**Swatibhiste/Swatibhiste** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend Developer  
+🌱 Java | Spring Boot | React | MySQL | Microservices
+🧩 REST APIs | Vendor Management System  
+📍 India  
 
-Here are some ideas to get you started:
+### 🔧 Skills
+- Java, Spring Boot, Hibernate
+- RESTful APIs
+- MySQL
+- React (Basics)
+- Git & GitHub
+- Microservices
+- JDBC
+- cloud AWS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projects
+- **Vendor Management System**
+  - Full-stack application using React & Spring Boot
+  - CRUD operations, validation, API integration
+  - MySQL database
+
+### 🔗 Connect with me
+www.linkedin.com/in/swati-bhiste-745543245
+
